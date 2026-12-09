@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "category": "Messen",
+    "question": "Wie groß ist der Innenwiderstand eines idealen Voltmeters?",
+    "answer": "Unendlich groß: Rᵥ → ∞ Ω. Es soll keinen Strom aufnehmen."
+  },
+  {
+    "id": 2,
+    "category": "Messen",
+    "question": "Wie groß ist der Innenwiderstand eines idealen Amperemeters?",
+    "answer": "Null: Rₐ = 0 Ω. Es soll den Strom nicht beeinflussen."
+  },
+  {
+    "id": 3,
+    "category": "Messen",
+    "question": "Was bedeutet Rückwirkung beim Messen?",
+    "answer": "Das Messgerät verändert durch seinen Innenwiderstand das Netzwerk."
+  },
+  {
+    "id": 4,
+    "category": "Reale Quellen",
+    "question": "Wie verhält sich eine reale Spannungsquelle?",
+    "answer": "Ihre Ausgangsspannung sinkt bei steigendem Ausgangsstrom."
+  },
+  {
+    "id": 5,
+    "category": "Reale Quellen",
+    "question": "Wie verhält sich eine reale Stromquelle?",
+    "answer": "Ihr Ausgangsstrom sinkt bei steigender Ausgangsspannung."
+  },
+  {
+    "id": 6,
+    "category": "Reale Quellen",
+    "question": "Wie wird eine reale Spannungsquelle dargestellt?",
+    "answer": "Ideale Spannungsquelle U₀ mit Innenwiderstand Rᵢ in Reihe."
+  },
+  {
+    "id": 7,
+    "category": "Reale Quellen",
+    "question": "Wie wird eine reale Stromquelle dargestellt?",
+    "answer": "Ideale Stromquelle I₀ mit Innenwiderstand Rᵢ parallel."
+  },
+  {
+    "id": 8,
+    "category": "Äquivalente Quellen",
+    "question": "Wie rechnet man eine Spannungsquelle in eine Stromquelle um?",
+    "answer": "I₀ = U₀ / Rᵢ. Der Innenwiderstand bleibt gleich."
+  },
+  {
+    "id": 9,
+    "category": "Äquivalente Quellen",
+    "question": "Wie rechnet man eine Stromquelle in eine Spannungsquelle um?",
+    "answer": "U₀ = Rᵢ · I₀. Der Innenwiderstand bleibt gleich."
+  },
+  {
+    "id": 10,
+    "category": "Äquivalente Quellen",
+    "question": "Was ist der Kurzschlussstrom einer Spannungsquelle?",
+    "answer": "Der maximale Strom, der bei kurzgeschlossenen Klemmen fließt."
+  },
+  {
+    "id": 11,
+    "category": "Äquivalente Quellen",
+    "question": "Was ist die Leerlaufspannung einer Stromquelle?",
+    "answer": "Die maximale Klemmenspannung bei offenem Ausgang."
+  },
+  {
+    "id": 12,
+    "category": "Quellen zusammenschalten",
+    "question": "Was bewirkt die Reihenschaltung von Spannungsquellen?",
+    "answer": "Die Spannungen können sich addieren und die Lastspannung erhöhen."
+  },
+  {
+    "id": 13,
+    "category": "Quellen zusammenschalten",
+    "question": "Was kann bei parallel geschalteten Spannungsquellen passieren?",
+    "answer": "Es können Ausgleichsströme fließen, besonders bei unterschiedlichen Quellenspannungen."
+  },
+  {
+    "id": 14,
+    "category": "Quellen zusammenschalten",
+    "question": "Wann wird eine Quelle zum Verbraucher?",
+    "answer": "Wenn der Strom ein negatives Vorzeichen gemäß Generatorzählpfeilsystem hat."
+  },
+  {
+    "id": 15,
+    "category": "Leistungsanpassung",
+    "question": "Wann gibt eine reale Spannungsquelle maximale Leistung an die Last ab?",
+    "answer": "Bei Leistungsanpassung: R_L = Rᵢ."
+  },
+  {
+    "id": 16,
+    "category": "Leistungsanpassung",
+    "question": "Wie lautet die Formel der Lastleistung?",
+    "answer": "P_L = I² · R_L = (U₀ / (Rᵢ + R_L))² · R_L."
+  },
+  {
+    "id": 17,
+    "category": "Leistungsanpassung",
+    "question": "Wie groß ist die maximale Lastleistung?",
+    "answer": "P_L,max = U₀² / (4 · Rᵢ)."
+  },
+  {
+    "id": 18,
+    "category": "Leistungsanpassung",
+    "question": "Wie groß ist der maximale Strom bei Kurzschluss?",
+    "answer": "I_max = U₀ / Rᵢ (bei R_L = 0)."
+  },
+  {
+    "id": 19,
+    "category": "Leistungsanpassung",
+    "question": "Was bedeutet Leistungsanpassung?",
+    "answer": "Der Lastwiderstand entspricht dem Innenwiderstand: R_L = Rᵢ."
+  },
+  {
+    "id": 20,
+    "category": "Wirkungsgrad",
+    "question": "Was ist der Wirkungsgrad?",
+    "answer": "Das Verhältnis von Lastleistung zu gesamter Quellenleistung: η = P_L / P_ges · 100 %."
+  },
+  {
+    "id": 21,
+    "category": "Wirkungsgrad",
+    "question": "Wie hoch ist der Wirkungsgrad bei Leistungsanpassung?",
+    "answer": "50 %. Die Hälfte der Quellenleistung wird an der Last abgegeben."
+  },
+  {
+    "id": 22,
+    "category": "Wirkungsgrad",
+    "question": "Wie verhält sich der Wirkungsgrad bei sehr hochohmiger Last?",
+    "answer": "Er nähert sich 100 %."
+  },
+  {
+    "id": 23,
+    "category": "Überlagerungssatz",
+    "question": "Was besagt der Überlagerungssatz?",
+    "answer": "Die Gesamtspannung oder der Gesamtstrom ist die Summe der Einzelwirkungen aller Quellen."
+  },
+  {
+    "id": 24,
+    "category": "Überlagerungssatz",
+    "question": "Wie setzt man eine ideale Spannungsquelle zu Null?",
+    "answer": "Durch einen Kurzschluss (U = 0)."
+  },
+  {
+    "id": 25,
+    "category": "Überlagerungssatz",
+    "question": "Wie setzt man eine ideale Stromquelle zu Null?",
+    "answer": "Durch einen Leerlauf (I = 0)."
+  },
+  {
+    "id": 26,
+    "category": "Überlagerungssatz",
+    "question": "Welche Voraussetzung hat der Überlagerungssatz?",
+    "answer": "Das Netzwerk muss linear sein."
+  },
+  {
+    "id": 27,
+    "category": "Überlagerungssatz",
+    "question": "Welche Größen dürfen überlagert werden?",
+    "answer": "Nur lineare Größen wie Strom und Spannung, nicht die Leistung."
+  },
+  {
+    "id": 28,
+    "category": "Netzwerkanalyse",
+    "question": "Wie viele Unbekannte hat ein Netzwerk mit Z Zweigen?",
+    "answer": "Z Unbekannte – pro Zweig genau eine."
+  },
+  {
+    "id": 29,
+    "category": "Netzwerkanalyse",
+    "question": "Wie lautet das erste Kirchhoffsche Gesetz?",
+    "answer": "Knotengesetz: Die Summe aller Ströme an einem Knoten ist null."
+  },
+  {
+    "id": 30,
+    "category": "Netzwerkanalyse",
+    "question": "Wie viele unabhängige Knotengleichungen gibt es bei K Knoten?",
+    "answer": "K − 1 unabhängige Knotengleichungen."
+  },
+  {
+    "id": 31,
+    "category": "Netzwerkanalyse",
+    "question": "Wie viele unabhängige Maschengleichungen braucht man?",
+    "answer": "M = Z − (K − 1)."
+  },
+  {
+    "id": 32,
+    "category": "Netzwerkanalyse",
+    "question": "Was ist ein vollständiger Baum?",
+    "answer": "Eine Verbindung aller K Knoten ohne geschlossene Maschen; er benötigt K − 1 Zweige."
+  },
+  {
+    "id": 33,
+    "category": "Netzwerkanalyse",
+    "question": "Was ist die Methode des Auftrennens von Maschen?",
+    "answer": "Maschengleichung aufstellen, einen Zweig entfernen und wiederholen, bis keine Masche bleibt."
+  },
+  {
+    "id": 34,
+    "category": "Netzwerkanalyse",
+    "question": "Wie viele Gleichungen braucht ein Netzwerk mit Z Zweigen insgesamt?",
+    "answer": "Genau Z linear unabhängige Gleichungen."
+  },
+  {
+    "id": 35,
+    "category": "Maschenstromverfahren",
+    "question": "Was ist das Ziel des Maschenstromverfahrens?",
+    "answer": "Das Netzwerk mit M Maschenströmen und M Gleichungen zu lösen."
+  },
+  {
+    "id": 36,
+    "category": "Maschenstromverfahren",
+    "question": "Wie funktioniert das Maschenstromverfahren grundsätzlich?",
+    "answer": "Maschen wählen, virtuelle Maschenströme festlegen und Maschengleichungen aufstellen."
+  },
+  {
+    "id": 37,
+    "category": "Maschenstromverfahren",
+    "question": "Wie erhält man Zweigströme aus Maschenströmen?",
+    "answer": "Durch Addition oder Subtraktion der beteiligten Maschenströme."
+  },
+  {
+    "id": 38,
+    "category": "Knotenpotentialverfahren",
+    "question": "Was ist der Ausgangspunkt des Knotenpotentialverfahrens?",
+    "answer": "Ein Netzwerk mit Stromquellen und einem festgelegten Bezugsknoten."
+  },
+  {
+    "id": 39,
+    "category": "Knotenpotentialverfahren",
+    "question": "Was ist das Bezugspotential?",
+    "answer": "Das festgelegte Potential eines Bezugsknotens, meist φ = 0 V."
+  },
+  {
+    "id": 40,
+    "category": "Knotenpotentialverfahren",
+    "question": "Wie viele Knotenspannungen gibt es bei K Knoten?",
+    "answer": "K − 1 Knotenspannungen gegenüber dem Bezugsknoten."
+  },
+  {
+    "id": 41,
+    "category": "Knotenpotentialverfahren",
+    "question": "Wie werden Zweigströme im Knotenpotentialverfahren bestimmt?",
+    "answer": "Mit dem Ohmschen Gesetz aus Zweigspannungen und Widerständen."
+  },
+  {
+    "id": 42,
+    "category": "Knotenpotentialverfahren",
+    "question": "Was ist das Ergebnis des Knotenpotentialverfahrens?",
+    "answer": "Knotenspannungen, daraus Zweigspannungen und anschließend Zweigströme."
+  }
+]
